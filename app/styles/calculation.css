@@ -1,0 +1,255 @@
+/* Shared calculation presentation. */
+
+.calculation-formula {
+  max-width:100%;
+  min-width:0;
+  overflow-x:auto;
+  overscroll-behavior-inline:contain;
+  background:#f3f6fb;
+  border:1px solid #dce2e9;
+  border-radius:14px;
+  padding:12px 16px;
+  margin:12px 0;
+  color:#0b1220;
+  font-size:clamp(13px,1.3vw,18px)
+}
+.calculation-formula .katex-display {
+  margin:0.5em 0;
+  text-align:left
+}
+.calculation-formula .katex-display>.katex {
+  text-align:left
+}
+.formula-substitution {
+  overflow-wrap:anywhere;
+  white-space:normal
+}
+.formula-variables {
+  margin:14px 0;
+  color:#475569;
+  font-size:13px
+}
+.formula-variables summary {
+  cursor:pointer;
+  font-weight:600;
+  color:#00479c
+}
+.formula-variables dl {
+  margin-top:12px;
+  display:grid;
+  gap:8px
+}
+.formula-variables dl>div {
+  display:grid;
+  grid-template-columns:minmax(95px,1fr) minmax(0,3fr);
+  gap:12px;
+  border-bottom:1px solid #e0e5ec;
+  padding:8px 0
+}
+.formula-variables dt {
+  font-family:var(--pw-font-data);
+  color:#0b1220
+}
+.formula-variables dd {
+  margin:0
+}
+
+@media(max-width:680px) {
+
+  .formula-variables dl>div {
+    grid-template-columns:1fr;
+    gap:3px
+  }
+}
+
+.iteration-summary {
+  display:grid;
+  gap:12px;
+  background:#f3f6fb;
+  border:1px solid #cdddf0;
+  border-left:4px solid #0062d3;
+  border-radius:14px;
+  margin:16px 0;
+  padding:16px;
+  color:#0b1220
+}
+.iteration-header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  flex-wrap:wrap
+}
+.iteration-header>span {
+  padding:4px 9px;
+  border-radius:7px;
+  font-size:12px;
+  font-weight:500
+}
+.iteration-converged {
+  color:#17634e;
+  background:#dcece4
+}
+.iteration-pending {
+  color:#475569;
+  background:#e6e8ec
+}
+.iteration-values {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px
+}
+.iteration-values>div {
+  padding:12px;
+  background:white;
+  border-radius:10px;
+  min-width:0
+}
+.iteration-values small {
+  display:block;
+  font-size:12px;
+  color:#475569;
+  margin-bottom:5px
+}
+.iteration-values strong {
+  font-size:clamp(16px,2vw,23px);
+  font-weight:500;
+  overflow-wrap:anywhere
+}
+.iteration-summary>p, .iteration-summary details p {
+  font-size:13px;
+  color:#475569;
+  line-height:1.5
+}
+.iteration-summary details {
+  margin:0
+}
+.iteration-summary dd {
+  overflow-wrap:anywhere
+}
+.trace-note {
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  background:#f3f6fb;
+  border-left:3px solid #0062d3;
+  border-radius:10px;
+  padding:14px;
+  color:#0b1220;
+  margin:12px 0
+}
+.trace-note svg {
+  flex:none;
+  color:#0062d3;
+  margin-top:2px
+}
+.trace-note strong {
+  font-size:14px;
+  font-weight:600
+}
+.trace-note p {
+  font-size:13px;
+  line-height:1.5;
+  margin-top:4px;
+  overflow-wrap:anywhere
+}
+
+@media(max-width:500px) {
+
+  .iteration-values {
+    grid-template-columns:1fr
+  }
+}
+
+.ws .formula-variables {
+  margin-top:18px;
+  border:1px solid #dce2e9;
+  border-radius:12px;
+  padding:0 16px;
+  background:#fff
+}
+.ws .formula-variables>summary {
+  padding:14px 0;
+  line-height:1.4
+}
+.ws .formula-variables dl {
+  margin:0 0 14px
+}
+.calculation-formula {
+  padding:16px 20px;
+  margin:16px 0;
+  line-height:1.6
+}
+.calculation-formula .katex-display {
+  margin:.3em 0
+}
+
+.location-category {
+  display:inline-flex;
+  align-items:center;
+  border-radius:8px;
+  background:#eff2f6;
+  padding:5px 10px;
+  color:#34445a;
+  font-size:13px
+}
+
+.report-overview {
+  display:grid;
+  grid-template-columns:minmax(0,2fr) minmax(0,1fr);
+  gap:16px;
+  align-items:stretch
+}
+.report-summary {
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:8px;
+  padding:clamp(24px,3vw,42px);
+  background:#f3f6fb;
+  border:1px solid #dce2e9;
+  border-radius:var(--pw-r-card)
+}
+.report-summary small {
+  color:#475569;
+  font-size:13px
+}
+.report-summary strong {
+  font-size:clamp(30px,4vw,56px);
+  line-height:1.05;
+  font-weight:500;
+  overflow-wrap:anywhere
+}
+
+.report-summary span {
+  font-size:12px;
+  line-height:1.4;
+  align-self:flex-start
+}
+
+.ws :is(.ws-table-scroll,.calculation-formula,.workflow-nav,.sip-dialog) {
+  scrollbar-width:none;
+  -ms-overflow-style:none
+}
+.ws :is(.ws-table-scroll,.calculation-formula,.workflow-nav,.sip-dialog)::-webkit-scrollbar {
+  display:none
+}
+.ws :is(.ws-table-scroll,.calculation-formula,.workflow-nav):focus-visible {
+  outline:2px solid #0062d3;
+  outline-offset:2px
+}
+.ws-table-scroll {
+  min-width:0
+}
+
+@media(max-width:560px) {
+
+  .report-overview {
+    grid-template-columns:minmax(0,1fr)
+  }
+  .calculation-formula {
+    padding:14px
+  }
+
+}
