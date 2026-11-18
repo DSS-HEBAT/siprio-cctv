@@ -1,0 +1,185 @@
+/* ==========================================================================
+   Primero AI — starter design tokens
+   Source : https://primero.com/ (homepage, EN)
+   Taken  : 2026-12-02
+   Values : transcribed from the site's compiled CSS custom properties,
+            not from the generic automated palette (see README.md).
+   Fonts  : not bundled. Load "Rethink Sans" (variable 400–800) and,
+            only for data/numeric UI, "Space Mono".
+   ========================================================================== */
+
+:root {
+  /* ---- Brand / sky ------------------------------------------------------ */
+  --pw-sky: #0062d3;
+  --pw-sky-deep: #00479c;
+  --pw-footer-sky: #0065cc;
+
+  /* ---- Cloud (content on sky) ------------------------------------------ */
+  --pw-cloud: #f3f6fb;
+  --pw-cloud-dim: rgb(243 246 251 / 0.76);
+  --pw-cloud-faint: rgb(243 246 251 / 0.5);
+  --pw-hairline-inverse: rgb(243 246 251 / 0.26);
+
+  /* ---- Paper / surfaces ------------------------------------------------ */
+  --pw-paper: #f3f4f6;
+  --pw-surface: #ffffff;
+  --pw-surface-sunk: #e6e8ec;
+
+  /* ---- Ink (content on paper) ------------------------------------------ */
+  --pw-ink: #0b1220;
+  --pw-ink-2: rgb(11 18 32 / 0.55);
+  --pw-ink-3: rgb(11 18 32 / 0.12);
+  --pw-ink-idle: rgb(11 18 32 / 0.22);
+  --pw-hairline: rgb(11 18 32 / 0.06);
+
+  /* ---- Accent ---------------------------------------------------------- */
+  --pw-accent: #026dcc;
+  --pw-accent-tint: rgb(0 98 211 / 0.08);
+  --pw-accent-ink: #0b3f86;
+  --pw-grass: #e4c45c;
+
+  /* ---- Frosted overlays ------------------------------------------------ */
+  --pw-frost-rest: rgb(10 10 10 / 0.4);
+  --pw-frost-hover: rgb(10 10 10 / 0.68);
+  --pw-frost-dense: rgb(10 10 10 / 0.82);
+  --pw-frost-blur: 16px;
+
+  /* ---- Industry area colours ------------------------------------------- */
+  --pw-area-sky-bg: #dfe8f4;
+  --pw-area-sky: #2c5a9c;
+  --pw-area-earth-bg: #f0e5dc;
+  --pw-area-earth: #7c4a30;
+  --pw-area-teal-bg: #dcebeb;
+  --pw-area-teal: #2c636d;
+
+  /* ---- Semantic -------------------------------------------------------- */
+  --primia-success: #147c73;
+  --primia-error: #b54861;
+  --color-success-50: #e1ede7;
+  --color-success-700: #2a6253;
+  --color-warning-50: #f3e9cb;
+  --color-warning-500: #b18410;
+  --color-warning-700: #6e5420;
+  --color-error-50: #f3e2e2;
+  --color-error-700: #8a3a41;
+  --color-info-50: #e4f2fe;
+  --color-info-700: #005eb1;
+
+  /* ---- Product-window chrome (macOS traffic lights) -------------------- */
+  --pw-mac-close: #ff5f57;
+  --pw-mac-min: #febc2e;
+  --pw-mac-max: #28c840;
+
+  /* ---- Typography ------------------------------------------------------ */
+  --font-sans: "Rethink Sans", system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+  --pw-font: var(--font-sans);
+  --pw-font-data: var(--font-mono);
+
+  --pw-display-xl: clamp(2.625rem, 6vw, 6.5rem);      /*  42 → 104 */
+  --pw-display-l: clamp(2.125rem, 5.4vw, 5.5rem);     /*  34 →  88 */
+  --pw-hero-h1: clamp(2.4rem, calc(2.9vw + 26px), 6.4rem); /* 38 → 102 */
+  --pw-title-xl: clamp(2.25rem, 4.6vw, 4.25rem);      /*  36 →  68 */
+  --pw-statement: clamp(1.75rem, 3.35vw, 3.5rem);     /*  28 →  56 */
+  --pw-title-l: clamp(1.875rem, 3.3vw, 3rem);         /*  30 →  48 */
+  --pw-title-ml: clamp(1.375rem, 1.9vw, 1.875rem);    /*  22 →  30 */
+  --pw-title-m: 1.375rem;                              /*  22 */
+  --pw-title-s: 1.25rem;                               /*  20 */
+  --pw-body-l: 1.0625rem;                              /*  17 */
+  --pw-body: 1rem;                                     /*  16 */
+  --pw-body-s: 0.9375rem;                              /*  15 */
+  --pw-ui: 0.96875rem;                                 /*  15.5 */
+  --pw-caption: 0.8125rem;                             /*  13 */
+  --pw-kicker: 0.6875rem;                              /*  11 */
+
+  --pw-track-display: -0.035em;
+  --pw-track-title: -0.02em;
+  --pw-track-kicker: 0.12em;
+  --pw-leading-hero: 0.94;
+  --pw-leading-display: 0.98;
+  --pw-leading-title: 1.04;
+  --pw-leading-body: 1.5;
+
+  /* ---- Spacing --------------------------------------------------------- */
+  --spacing-4px: 4px;
+  --spacing-8px: 8px;
+  --spacing-12px: 12px;
+  --spacing-16px: 16px;
+  --spacing-20px: 20px;
+  --spacing-24px: 24px;
+  --spacing-32px: 32px;
+  --spacing-40px: 40px;
+  --spacing-48px: 48px;
+  --spacing-64px: 64px;
+  --spacing-80px: 80px;
+  --spacing-96px: 96px;
+
+  /* ---- Layout ---------------------------------------------------------- */
+  --pw-cols: 12;
+  --pw-max: 1920px;
+  --pw-col-gap: var(--spacing-24px);
+  --pw-gutter: 20px;
+  --pw-edge: max(var(--pw-gutter), calc((100vw - var(--pw-max)) / 2));
+  --pw-section-y: clamp(80px, 7.7vw, 128px);
+  --pw-block-y: clamp(48px, 5vw, 84px);
+
+  /* ---- Radii ----------------------------------------------------------- */
+  --pw-r-scene: 4px;
+  --pw-r-control: 18px;
+  --pw-r-card: 30px;
+  --pw-r-sheet: 40px;
+  --pw-r-pill: 999px;
+  --pw-squircle: superellipse(1.8);
+
+  /* ---- Motion ---------------------------------------------------------- */
+  --pw-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --pw-ease-ui: cubic-bezier(0.2, 0, 0, 1);
+  --pw-dur-quick: 0.15s;
+  --pw-dur-base: 0.35s;
+  --pw-dur-slow: 0.6s;
+  --pw-dur-reveal: 1.1s;
+
+  /* ---- Stacking -------------------------------------------------------- */
+  --pw-z-nav: 20;
+  --pw-z-cursor: 30;
+  --pw-z-contact: 60;
+}
+
+@media (min-width: 901px) {
+  :root {
+    --pw-gutter: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --pw-dur-quick: 1ms;
+    --pw-dur-base: 1ms;
+    --pw-dur-slow: 1ms;
+    --pw-dur-reveal: 1ms;
+  }
+}
+
+/* Surface contexts: opt into a world instead of re-mapping text colours. */
+[data-surface="sky"] {
+  --pw-on: var(--pw-cloud);
+  --pw-on-2: var(--pw-cloud-dim);
+  --pw-on-3: var(--pw-hairline-inverse);
+  --pw-on-bg: var(--pw-sky);
+}
+
+[data-surface="paper"] {
+  --pw-on: var(--pw-ink);
+  --pw-on-2: var(--pw-ink-2);
+  --pw-on-3: var(--pw-ink-3);
+  --pw-on-bg: var(--pw-paper);
+}
+
+/* Progressive enhancement: true squircles where the browser supports them.
+   Tagged buttons use --pw-r-control × 1.8; icon chips use × 1.26. */
+@supports (corner-shape: superellipse(2)) {
+  .pw-squircle {
+    border-radius: calc(var(--pw-r-control) * 1.8);
+    corner-shape: var(--pw-squircle);
+  }
+}
