@@ -1,0 +1,58 @@
+[
+  {
+    "kode": "C1",
+    "nama": "Riwayat kerawanan",
+    "satuan": "kejadian/km/th",
+    "skala": "rasio",
+    "sumber_data": "Rekap Polsek/desa; wawancara RT"
+  },
+  {
+    "kode": "C2",
+    "nama": "Volume mobilitas malam",
+    "satuan": "orang/jam",
+    "skala": "rasio",
+    "sumber_data": "Counting manual 18.00–24.00"
+  },
+  {
+    "kode": "C3",
+    "nama": "Defisiensi penerangan",
+    "satuan": "skor 1–5",
+    "skala": "ordinal",
+    "sumber_data": "Survei observasi malam; data Dishub"
+  },
+  {
+    "kode": "C4",
+    "nama": "Efisiensi coverage",
+    "satuan": "m²/titik",
+    "skala": "rasio",
+    "sumber_data": "Geometri OSM; uji pandang"
+  },
+  {
+    "kode": "C5",
+    "nama": "Kepadatan penghuni",
+    "satuan": "kamar/km",
+    "skala": "rasio",
+    "sumber_data": "Pendataan indekos; profil desa"
+  },
+  {
+    "kode": "C6",
+    "nama": "Derajat simpul jalan",
+    "satuan": "cabang",
+    "skala": "rasio",
+    "sumber_data": "Ekstraksi OSM; observasi"
+  },
+  {
+    "kode": "C7",
+    "nama": "Coverage gap CCTV",
+    "satuan": "meter",
+    "skala": "rasio",
+    "sumber_data": "Koordinat GPS kamera eksisting"
+  },
+  {
+    "kode": "C8",
+    "nama": "Kedekatan fasilitas rentan",
+    "satuan": "unit POI/150 m",
+    "skala": "rasio",
+    "sumber_data": "Observasi; POI OSM"
+  }
+]

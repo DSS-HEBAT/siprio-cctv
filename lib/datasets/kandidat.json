@@ -1,0 +1,262 @@
+[
+  {
+    "id": "A1",
+    "name": "Area permukiman Sayang",
+    "address": "Sayang",
+    "group": "Utama",
+    "notes": "Gang residensial · Referensi belum diverifikasi · Nama desa didukung BPS; gang dan posisi pin belum terkonfirmasi.",
+    "scores": {
+      "C1": 12,
+      "C2": 120,
+      "C3": 4,
+      "C4": 180,
+      "C5": 410,
+      "C6": 2,
+      "C7": 260,
+      "C8": 9
+    },
+    "source": "kandidat.json · referensi/simulasi",
+    "latitude": -6.9335,
+    "longitude": 107.7733
+  },
+  {
+    "id": "A2",
+    "name": "Koridor jalan Cikeruh",
+    "address": "Cikeruh",
+    "group": "Utama",
+    "notes": "Ruas jalan · Referensi belum diverifikasi · Nama desa didukung BPS; segmen dan posisi pin belum terkonfirmasi.",
+    "scores": {
+      "C1": 8,
+      "C2": 310,
+      "C3": 2,
+      "C4": 520,
+      "C5": 150,
+      "C6": 3,
+      "C7": 180,
+      "C8": 5
+    },
+    "source": "kandidat.json · referensi/simulasi",
+    "latitude": -6.934,
+    "longitude": 107.7768
+  },
+  {
+    "id": "A3",
+    "name": "Area jalan Hegarmanah",
+    "address": "Hegarmanah",
+    "group": "Utama",
+    "notes": "Persimpangan · Referensi belum diverifikasi · Nama desa didukung BPS; simpul jalan spesifik belum terkonfirmasi.",
+    "scores": {
+      "C1": 15,
+      "C2": 460,
+      "C3": 4,
+      "C4": 780,
+      "C5": 150,
+      "C6": 5,
+      "C7": 110,
+      "C8": 14
+    },
+    "source": "kandidat.json · referensi/simulasi",
+    "latitude": -6.9336,
+    "longitude": 107.7783
+  },
+  {
+    "id": "A4",
+    "name": "Area Jalan Ciseke RW 03",
+    "address": "Cikeruh",
+    "group": "Utama",
+    "notes": "Jalan lingkungan · Referensi belum diverifikasi · Sumber alamat mendukung Ciseke RW 03, Cikeruh; posisi pin belum terkonfirmasi.",
+    "scores": {
+      "C1": 3.2,
+      "C2": 95,
+      "C3": 4,
+      "C4": 360,
+      "C5": 38,
+      "C6": 2,
+      "C7": 420,
+      "C8": 5
+    },
+    "source": "kandidat.json · referensi/simulasi",
+    "latitude": -6.9338893,
+    "longitude": 107.7757387
+  },
+  {
+    "id": "A5",
+    "name": "Area Jalan Caringin – Sayang",
+    "address": "Sayang",
+    "group": "Utama",
+    "notes": "Akses permukiman · Referensi belum diverifikasi · Daftar pendidikan mendukung Caringin, Sayang; koordinat dekat referensi sekolah, bukan bukti posisi di jalan.",
+    "scores": {
+      "C1": 2.8,
+      "C2": 110,
+      "C3": 3,
+      "C4": 390,
+      "C5": 42,
+      "C6": 3,
+      "C7": 350,
+      "C8": 6
+    },
+    "source": "kandidat.json · referensi/simulasi",
+    "latitude": -6.9402,
+    "longitude": 107.7686
+  },
+  {
+    "id": "A6",
+    "name": "Area Wangsa Rajasa – GKPN",
+    "address": "Cibeusi",
+    "group": "Cadangan",
+    "notes": "Akses permukiman · Referensi belum diverifikasi · Sumber alamat mendukung Wangsa Rajasa di Jalan GKPN, Cibeusi; akses persis belum terkonfirmasi.",
+    "scores": {
+      "C1": 2.5,
+      "C2": 80,
+      "C3": 3,
+      "C4": 420,
+      "C5": 55,
+      "C6": 2,
+      "C7": 300,
+      "C8": 4
+    },
+    "source": "kandidat.json · referensi/simulasi",
+    "latitude": -6.9413093,
+    "longitude": 107.7646555
+  },
+  {
+    "id": "A7",
+    "name": "Area Halte IPDN B",
+    "address": "Cibeusi",
+    "group": "Cadangan",
+    "notes": "Halte angkutan umum · Referensi belum diverifikasi · Direktori ModaHub mendukung nama halte, bukan koordinat pin yang digunakan.",
+    "scores": {
+      "C1": 2.1,
+      "C2": 160,
+      "C3": 2,
+      "C4": 510,
+      "C5": 18,
+      "C6": 4,
+      "C7": 180,
+      "C8": 8
+    },
+    "source": "kandidat.json · referensi/simulasi",
+    "latitude": -6.9358193,
+    "longitude": 107.765107
+  },
+  {
+    "id": "A8",
+    "name": "Area SMPN 1 Jatinangor",
+    "address": "Hegarmanah",
+    "group": "Cadangan",
+    "notes": "Belokan jalan umum · Referensi belum diverifikasi · Koordinat sama dengan referensi SMPN 1 Jatinangor (-6.9306, 107.7801); bukan posisi belokan yang terukur.",
+    "scores": {
+      "C1": 2.9,
+      "C2": 140,
+      "C3": 4,
+      "C4": 450,
+      "C5": 32,
+      "C6": 3,
+      "C7": 280,
+      "C8": 7
+    },
+    "source": "kandidat.json · referensi/simulasi",
+    "latitude": -6.9306,
+    "longitude": 107.7801
+  },
+  {
+    "id": "A9",
+    "name": "Area Puri Indah RW 07",
+    "address": "Cikeruh",
+    "group": "Cadangan",
+    "notes": "Akses permukiman · Referensi belum diverifikasi · Sumber lokal mendukung Puri Indah RW 07, Dusun Ciawi, Cikeruh; posisi akses belum terkonfirmasi.",
+    "scores": {
+      "C1": 3.4,
+      "C2": 105,
+      "C3": 4,
+      "C4": 370,
+      "C5": 48,
+      "C6": 2,
+      "C7": 410,
+      "C8": 6
+    },
+    "source": "kandidat.json · referensi/simulasi",
+    "latitude": -6.9411753,
+    "longitude": 107.7764118
+  },
+  {
+    "id": "A10",
+    "name": "Area Sukawening RW 06",
+    "address": "Hegarmanah",
+    "group": "Cadangan",
+    "notes": "Jalan lingkungan · Referensi belum diverifikasi · Profil desa mendukung RW 06 Sukawening; portal Sumedang mencatat titik menara lain di kawasan tersebut. RT dan pin kandidat belum terkonfirmasi.",
+    "scores": {
+      "C1": 3,
+      "C2": 90,
+      "C3": 4,
+      "C4": 340,
+      "C5": 44,
+      "C6": 2,
+      "C7": 460,
+      "C8": 5
+    },
+    "source": "kandidat.json · referensi/simulasi",
+    "latitude": -6.9318,
+    "longitude": 107.7809
+  },
+  {
+    "id": "A11",
+    "name": "Area sekolah Darul Fatwa",
+    "address": "Jatiroke",
+    "group": "Cadangan",
+    "notes": "Pertigaan jalan umum · Referensi belum diverifikasi · Koordinat sama dengan referensi SMAS Darul Fatwa (-6.9395, 107.7896); bukan bukti posisi pertigaan atau SMP.",
+    "scores": {
+      "C1": 2.4,
+      "C2": 125,
+      "C3": 3,
+      "C4": 480,
+      "C5": 26,
+      "C6": 4,
+      "C7": 330,
+      "C8": 8
+    },
+    "source": "kandidat.json · referensi/simulasi",
+    "latitude": -6.9395,
+    "longitude": 107.7896
+  },
+  {
+    "id": "A12",
+    "name": "Area Taraju–Kiaraberes",
+    "address": "Cipacing",
+    "group": "Cadangan",
+    "notes": "Koridor jalan lingkungan · Referensi belum diverifikasi · Sumber pendidikan mendukung Dusun Kiara Beres di Cipacing, tetapi hubungan Taraju, batas desa dan pin kandidat belum dipastikan.",
+    "scores": {
+      "C1": 3.1,
+      "C2": 75,
+      "C3": 5,
+      "C4": 320,
+      "C5": 22,
+      "C6": 3,
+      "C7": 520,
+      "C8": 4
+    },
+    "source": "kandidat.json · referensi/simulasi",
+    "latitude": -6.9452,
+    "longitude": 107.7675
+  },
+  {
+    "id": "A13",
+    "name": "Area Gerbang D Unpad",
+    "address": "Hegarmanah",
+    "group": "Cadangan",
+    "notes": "Akses pejalan kaki · Referensi belum diverifikasi · Situs resmi Unpad mengonfirmasi Gerbang D/Tugu Makalang; koordinat akses spesifik belum terkonfirmasi.",
+    "scores": {
+      "C1": 2,
+      "C2": 190,
+      "C3": 2,
+      "C4": 560,
+      "C5": 14,
+      "C6": 5,
+      "C7": 140,
+      "C8": 9
+    },
+    "source": "kandidat.json · referensi/simulasi",
+    "latitude": -6.931553,
+    "longitude": 107.77583
+  }
+]
