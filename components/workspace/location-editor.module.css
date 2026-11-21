@@ -1,0 +1,8 @@
+.coordinates { grid-column: 1 / -1; display: grid; gap: 12px; border: 1px solid #dce2e9; border-radius: 14px; padding: 16px; background: #f8fafc; }
+.heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.heading a { display: inline-flex; align-items: center; gap: 6px; color: #00479c; font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
+.coordinates p { font-size: 13px; color: #53647a; line-height: 1.5; }
+.fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.fields label { min-width: 0; }
+.fields input { width: 100%; min-width: 0; }
+@media (max-width: 520px) { .fields { grid-template-columns: 1fr; } }
