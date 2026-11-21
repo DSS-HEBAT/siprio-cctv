@@ -1,0 +1,14 @@
+.stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.stack > * { min-width: 0; }
+.form { margin-top: 20px; }
+.form > h3 { font-size: 18px; margin: 4px 0 0; }
+.presets { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.historyAction { display: flex; margin-top: 24px; }
+@media (max-width: 620px) {
+  .historyAction > a { width: 100%; justify-content: center; }
+}
