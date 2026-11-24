@@ -1,0 +1,22 @@
+.layout { display: grid; gap: 20px; min-width: 0; scroll-margin-top: 92px; }
+.navigation { display: grid; gap: 12px; padding: 18px; border: 1px solid var(--pw-ink-3); border-radius: 14px; background: white; min-width: 0; }
+.heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.heading h3 { margin: 0; font-size: 17px; }
+.heading small { color: #475569; font-size: 13px; }
+.steps { display: flex; gap: 8px; overflow-x: auto; padding: 3px; min-width: 0; }
+.steps button { flex: 1 0 96px; min-width: 0; display: grid; align-content: start; gap: 6px; padding: 12px; text-align: left; font: inherit; font-size: 13px; line-height: 1.4; color: #334155; background: #f8fafc; border: 1px solid #dce2e9; border-radius: 10px; cursor: pointer; }
+.steps button span { color: #475569; font-size: 12px; }
+.steps button strong { font-weight: 600; overflow-wrap: anywhere; }
+.steps button[aria-current="step"] { border-color: var(--pw-sky); background: var(--pw-accent-tint); color: var(--pw-accent-ink); }
+.steps button[aria-current="step"] span { color: var(--pw-accent-ink); }
+.steps button:hover:not(:disabled) { border-color: var(--pw-sky); }
+.steps button:disabled { opacity: .5; cursor: not-allowed; }
+.steps button:focus-visible { outline: 2px solid var(--pw-sky); outline-offset: 2px; }
+.content { display: grid; gap: 16px; min-width: 0; }
+.content > * { min-width: 0; }
+.footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 1050px) { .layout { scroll-margin-top: 16px; } }
+@media (max-width: 620px) {
+  .navigation { padding: 14px; }
+  .footer > a, .footer > button { flex: 1 1 100%; justify-content: center; }
+}
