@@ -1,0 +1,5 @@
+const assert=require('node:assert/strict'),test=require('node:test'),fs=require('node:fs'),ts=require('typescript');
+const old=require.extensions['.ts'];require.extensions['.ts']=(module,filename)=>module._compile(ts.transpileModule(fs.readFileSync(filename,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,esModuleInterop:true}}).outputText,filename);
+const E=require('../lib/explain.ts');
+test('numeric trace TeX handles nested roots, negative powers and rejects arbitrary input',()=>{assert.equal(E.numericExpression('√((0.2 − 0.1)² + (0.3 − 0.4)²)'),String.raw`\sqrt{(0.2 - 0.1)^2 + (0.3 - 0.4)^2}`);assert.equal(E.numericExpression('√(1 + 2'),null);assert.equal(E.numericExpression('\\htmlClass{x}{a}'),null);assert.equal(E.precision(1.23e-9),'0.00000000123');assert.equal(E.precision(-1.2e22),'-12000000000000000000000');assert.equal(E.traceFormula('CR = CI / RI').tex,E.formulas.cr)});
+if(old)require.extensions['.ts']=old;else delete require.extensions['.ts'];
