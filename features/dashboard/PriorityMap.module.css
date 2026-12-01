@@ -1,0 +1,11 @@
+.map { height: clamp(320px, 39vw, 480px); width: 100%; border: 1px solid #dce2e9; border-radius: 16px; overflow: hidden; background: #e9edf1; isolation: isolate; z-index: 0; }
+.marker { background: transparent; border: 0; }
+.marker span { display: grid; place-items: center; width: 34px; height: 34px; border: 2px solid white; border-radius: 50%; color: white; font: 600 12px system-ui, sans-serif; box-shadow: 0 2px 6px #0b122040; }
+.first { background: #0062d3; }
+.secondary { background: #537eae; }
+.other { background: #687789; }
+.legend { display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 16px; }
+.legend span { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: #475569; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
+.note { margin-top: 12px; font-size: 12px; line-height: 1.5; color: #475569; }
+@media (max-width: 560px) { .map { height: 320px; border-radius: 12px; } }
