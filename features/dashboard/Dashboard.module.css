@@ -1,0 +1,194 @@
+/* Overview: balanced cards, clear status and consistent action spacing. */
+.focal {
+  gap:16px
+}
+.focal>:global(.ws-button) {
+  margin-top:4px
+}
+.metrics {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:16px
+}
+.metrics>:global(.ws-metric) {
+  min-width:0;
+  padding:clamp(18px,2vw,26px)
+}
+.metrics :global(.mono) {
+  font-size:clamp(24px,2.8vw,36px);
+  overflow-wrap:anywhere
+}
+.overview {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:20px;
+  align-items:stretch
+}
+.overview>:global(.ws-card) {
+  display:flex;
+  flex-direction:column;
+  gap:0;
+  padding:clamp(22px,2.5vw,34px)
+}
+.overview :global(.ws-card-heading) {
+  margin-bottom:24px
+}
+.weights {
+  display:grid;
+  gap:14px;
+  min-width:0
+}
+.weight {
+  display:grid;
+  gap:8px;
+  min-width:0
+}
+.weightLabel {
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+  align-items:center;
+  gap:10px;
+  font-size:14px;
+  line-height:1.45
+}
+.code {
+  padding:4px 7px;
+  background:#e7edf5;
+  color:#00479c;
+  border-radius:7px;
+  font:12px var(--pw-font-data)
+}
+.weightLabel strong {
+  font-size:13px;
+  font-weight:500;
+  white-space:nowrap
+}
+.weightTrack,.progressTrack {
+  height:7px;
+  background:#e5eaf1;
+  border-radius:999px;
+  overflow:hidden
+}
+.weightTrack>span,.progressTrack>span {
+  display:block;
+  height:100%;
+  background:var(--pw-sky);
+  border-radius:inherit
+}
+.progress {
+  padding:16px;
+  border:1px solid #dce5ef;
+  background:#f3f6fb;
+  border-radius:14px;
+  display:grid;
+  gap:12px;
+  margin-bottom:16px
+}
+.progress>div:first-child {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  color:#173c65;
+  font-size:14px
+}
+.progress :global(.mono) {
+  font-size:13px
+}
+.status {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  flex:1
+}
+.statusItem {
+  border:1px solid #dce2e9;
+  background:#f8fafc;
+  border-radius:14px;
+  padding:16px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:7px;
+  min-width:0
+}
+.statusTop {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  width:100%;
+  margin-bottom:4px
+}
+.statusIcon {
+  display:grid;
+  place-items:center;
+  width:36px;
+  height:36px;
+  border-radius:10px;
+  background:#e7edf5;
+  color:#00479c
+}
+.valid {
+  color:#2a7257
+}
+.invalid {
+  color:#966819
+}
+.statusItem small,.statusItem p {
+  color:#53647a;
+  font-size:12px;
+  line-height:1.5
+}
+.statusItem strong {
+  font-size:clamp(17px,1.5vw,21px);
+  line-height:1.25;
+  font-weight:600;
+  overflow-wrap:anywhere
+}
+.action {
+  display:flex;
+  justify-content:flex-start;
+  padding-top:20px;
+  margin-top:auto
+}
+.action :global(.ws-button) {
+  min-height:44px;
+  justify-content:space-between;
+  gap:16px
+}
+.ranking .action {
+  margin-top:4px
+}
+@media(max-width:1050px) {
+  .overview {
+    grid-template-columns:1fr
+  }
+  .metrics {
+    grid-template-columns:repeat(2,minmax(0,1fr))
+  }
+}
+@media(max-width:560px) {
+  .overview {
+    gap:14px
+  }
+  .overview>:global(.ws-card) {
+    padding:20px
+  }
+  .metrics {
+    gap:10px
+  }
+  .status {
+    gap:10px
+  }
+  .statusItem {
+    padding:12px
+  }
+  .weightLabel {
+    gap:7px;
+    font-size:13px
+  }
+  .action :global(.ws-button) {
+    width:100%
+  }
+}
