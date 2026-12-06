@@ -8,7 +8,7 @@ export function Hero({ dashboardHref }: { dashboardHref: string }) {
           <p className="kicker">Sistem pendukung keputusan · Jatinangor</p>
           <h1>Di mana CCTV perlu<br />
             {' '}dipasang lebih dulu?</h1>
-          <p className="hero-lede">SiPrioCCTV membantu menentukan prioritas pemasangan CCTV di permukiman mahasiswa Jatinangor menggunakan metode Flat AHP dan TOPSIS.</p>
+          <p className="hero-lede">SiPrioCCTV membantu menentukan prioritas pemasangan CCTV di permukiman mahasiswa Jatinangor dengan metode AHP dan TOPSIS.</p>
           <div className="hero-actions">
             <Action href={dashboardHref} label="Buka dashboard" />
             <Action href="#metode" label="Pelajari metode" kind="line" />
