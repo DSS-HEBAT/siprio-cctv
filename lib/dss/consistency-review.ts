@@ -11,7 +11,13 @@ export type RevisionSuggestion = {
   cr: number;
 };
 
-/** Test valid Saaty replacements independently, retaining only genuine CR improvements. */
+/**
+ * Mencoba setiap nilai skala Saaty untuk satu pasangan pada satu waktu dan menghitung ulang CR
+ * untuk menilai perbaikannya.
+ *
+ * Input: criteria (daftar kriteria), pairs (nilai pasangan), result (hasil AHP saat ini atau null).
+ * Output: Hingga tiga usulan perubahan satu nilai pasangan dengan CR terendah yang memperbaiki CR awal. Hasil kosong jika AHP belum tersedia atau sudah konsisten.
+ */
 export function suggestRevisions(criteria: Criterion[], pairs: Record<string, number>, result: AhpResult | null): RevisionSuggestion[] {
   if (!result || result.consistent) return [];
   const suggestions: RevisionSuggestion[] = [];

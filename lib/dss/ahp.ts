@@ -13,11 +13,23 @@ type Iteration = {
   error: number;
 };
 
+/**
+ * Menjumlahkan hasil kali elemen setiap baris dengan bobot pada kolom yang sama.
+ *
+ * Input: matrix (matriks perbandingan), weights (bobot sesuai urutan kolom).
+ * Output: Vektor hasil perkalian A × w.
+ */
 function multiplyMatrixVector(matrix: number[][], weights: number[]) {
   return matrix.map(row => row.reduce((sum, entry, j) => sum + entry * weights[j], 0));
 }
 
-// 01–02. Validate independent judgments and construct the reciprocal matrix.
+/**
+ * Tahap 01–02. Mengisi diagonal dengan 1 dan membentuk sisi bawah matriks dari kebalikan
+ * penilaian di sisi atas.
+ *
+ * Input: criteria (1–15 kriteria), pairs (nilai perbandingan tiap pasangan).
+ * Output: Matriks resiprokal, atau null jika jumlah kriteria atau nilai pasangan tidak valid.
+ */
 function buildReciprocalMatrix(criteria: Criterion[], pairs: Record<string, number>) {
   const n = criteria.length;
   if (n < 1 || n > 15) return null;
@@ -34,7 +46,13 @@ function buildReciprocalMatrix(criteria: Criterion[], pairs: Record<string, numb
   return matrix;
 }
 
-// 03. Normalize A × w repeatedly until the weights converge.
+/**
+ * Tahap 03. Menormalkan hasil A × w berulang kali hingga perubahan bobot di bawah toleransi
+ * atau batas iterasi tercapai.
+ *
+ * Input: matrix (matriks perbandingan resiprokal).
+ * Output: Bobot hasil normalisasi berulang A × w dan riwayat iterasi, atau null jika gagal konvergen.
+ */
 function powerIteration(matrix: number[][]) {
   const n = matrix.length;
   let weights = Array(n).fill(1 / n) as number[];
@@ -52,7 +70,13 @@ function powerIteration(matrix: number[][]) {
   return null;
 }
 
-// 04. Calculate lambda max from the mean of component-wise eigenvalue ratios.
+/**
+ * Tahap 04. Mengestimasi nilai eigen terbesar dari rata-rata rasio antara hasil A × w dan
+ * bobot pada indeks yang sama.
+ *
+ * Input: matrix (matriks perbandingan), weights (bobot sesuai urutan kriteria).
+ * Output: Vektor A × w, rasio per komponen, dan λ maks dari rata-rata rasio.
+ */
 function calculateLambda(matrix: number[][], weights: number[]) {
   const aw = multiplyMatrixVector(matrix, weights);
   const ratios = aw.map((entry, i) => entry / weights[i]);
@@ -60,7 +84,13 @@ function calculateLambda(matrix: number[][], weights: number[]) {
   return { aw, ratios, lambda };
 }
 
-// 05. Compare CR with Saaty's 10% consistency threshold.
+/**
+ * Tahap 05. Membandingkan indeks konsistensi (CI) dengan indeks acak (RI) untuk memperoleh CR.
+ * Untuk maksimal dua kriteria, CR bernilai 0.
+ *
+ * Input: lambda (λ maks), n (jumlah kriteria).
+ * Output: CI, RI, CR, dan status konsisten jika CR ≤ 0,1.
+ */
 function checkConsistency(lambda: number, n: number) {
   const ci = n === 1 ? 0 : Math.max(0, (lambda - n) / (n - 1));
   const ri = RI[n];
@@ -68,7 +98,12 @@ function checkConsistency(lambda: number, n: number) {
   return { ci, ri, cr, consistent: cr <= .1 };
 }
 
-/** Flat AHP: return all intermediate values, preserving the public result contract. */
+/**
+ * Menjalankan AHP datar untuk menghitung prioritas kriteria dan menguji konsistensi penilaian.
+ *
+ * Input: criteria (daftar kriteria), pairs (nilai perbandingan tiap pasangan).
+ * Output: Matriks, bobot, riwayat iterasi, dan hasil konsistensi AHP, atau null jika input tidak valid atau iterasi gagal konvergen.
+ */
 export function ahp(criteria: Criterion[], pairs: Record<string, number>) {
   const matrix = buildReciprocalMatrix(criteria, pairs);
   if (!matrix) return null;
